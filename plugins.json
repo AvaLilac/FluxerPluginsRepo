@@ -132,5 +132,11 @@
       "link": "https://codeberg.org/0simp/FluxerStuff/raw/branch/main/canary/plugins/MentionIcons.js",
       "description": "Adds icons to role mentions. Note that icons will not be added to role mentions which appear in the chat bar (where you type messages)"
     }
+    {
+      "name": "HideMedia",
+      "author": "Amethyst#5176",
+      "link": "https://codeberg.org/AvaLilac/Ava-s-AviaClient-Plugins/raw/branch/main/FluxerPlugins/HideMedia.js",
+      "description": "Hide attachments and embeds for individual messages via hover button"
+    }
   ]
 }
