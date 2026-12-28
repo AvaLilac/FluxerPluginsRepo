@@ -133,6 +133,12 @@
       "description": "Adds icons to role mentions. Note that icons will not be added to role mentions which appear in the chat bar (where you type messages)"
     }
     {
+      "name": "StaffTags",
+      "author": "0simp#8008",
+      "link": "https://codeberg.org/0simp/FluxerStuff/raw/branch/main/canary/plugins/StaffTags.js",
+      "description": "Adds tags to users with staff permissions"
+    }
+    {
       "name": "HideMedia",
       "author": "Amethyst#5176",
       "link": "https://codeberg.org/AvaLilac/Ava-s-AviaClient-Plugins/raw/branch/main/FluxerPlugins/HideMedia.js",
